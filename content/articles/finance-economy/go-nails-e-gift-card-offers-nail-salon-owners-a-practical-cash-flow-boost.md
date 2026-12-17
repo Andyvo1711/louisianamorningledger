@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-offers-nail-salon-owners-a-practical-cash-flow-boost
 excerpt: "A digital gift card gives nail salon owners a practical way to bring in money sooner while building loyalty and attracting first-time clients."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---

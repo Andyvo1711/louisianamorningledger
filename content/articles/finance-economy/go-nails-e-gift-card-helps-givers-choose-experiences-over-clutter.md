@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-helps-givers-choose-experiences-over-clutter"
 excerpt: "Choose an experience of beauty and self-care over one more item when gift shopping gets difficult."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: "Image: Go Nails"
 ---
