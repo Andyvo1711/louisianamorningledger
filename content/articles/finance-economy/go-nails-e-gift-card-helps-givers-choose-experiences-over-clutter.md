@@ -15,6 +15,8 @@ When someone has everything, the thoughtful move is something enjoyable that tak
 
 The Go Nails E-Gift Card is a digital nail salon gift card designed around that kind of enjoyment.
 
+Before the end-of-year celebrations take over, take a moment to plan a present that feels personal.
+
 ## Clutter-Free Luxury
 
 A manicure or pedicure is savored, not stored, and it brings comfort to daily routines.
